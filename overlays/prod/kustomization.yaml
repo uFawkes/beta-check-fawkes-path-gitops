@@ -31,4 +31,4 @@ patches:
 # Only an approved PR on this file changes what production runs.
 images:
   - name: ghcr.io/paruff/beta-check-fawkes-path
-    newTag: "a1bcdd5"
+    newTag: "f4d091b"
