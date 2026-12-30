@@ -63,6 +63,10 @@ spec:
             value: beta-check-fawkes-path
           - name: namespace
             value: fawkes
+          # The error-rate query reads this revision's pods only (uFawkes/fawkes#3936).
+          - name: canary-hash
+            valueFrom:
+              podTemplateHashValue: Latest
       # Rollouts points this Service at the canary pods; the smoke test calls it.
       canaryService: beta-check-fawkes-path-canary
       steps:
