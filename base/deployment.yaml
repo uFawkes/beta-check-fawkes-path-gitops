@@ -115,7 +115,7 @@ spec:
         fsGroup: 65534
       containers:
         - name: beta-check-fawkes-path
-          image: ghcr.io/paruff/beta-check-fawkes-path:2b71983
+          image: ghcr.io/paruff/beta-check-fawkes-path:2c5a290
           imagePullPolicy: Always
           ports:
             - name: http
